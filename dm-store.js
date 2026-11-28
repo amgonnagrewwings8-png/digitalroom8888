@@ -14,7 +14,7 @@ window.nabiDB = (() => {
   }
   async function add(table, row) {
     const r = await fetch(URL + table, { method: "POST", headers: { ...headers, Prefer: "return=representation" }, body: JSON.stringify(row) });
-    if (!r.ok) throw new Error(r.status);
+    if (!r.ok) throw new Error(r.status + " " + (await r.text()).slice(0, 120));
     return (await r.json())[0];
   }
   return { get, add };
@@ -49,7 +49,7 @@ window.dmStore = (() => {
       const m = await nabiDB.add("messages", { who, text });
       take([m]).forEach((x) => document.dispatchEvent(new CustomEvent("dm-added", { detail: x })));
     } catch (e) {
-      alert("ما وصلت الرسالة 😞 تأكدي من النت وجربي مرة ثانية");
+      alert("ما وصلت الرسالة 😞\n(" + e.message + ")");
     }
   }
 

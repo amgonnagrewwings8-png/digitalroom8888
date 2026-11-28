@@ -20,6 +20,47 @@ window.nabiDB = (() => {
   return { get, add };
 })();
 
+
+// ================================================
+// 🎀 مزامنة الستكرات والرسمات والدمى أونلاين (جدول kv)
+// أي شي ينحفظ بهالأسماء ينرفع لـ Supabase، ولما تفتحين الموقع من أي جهاز ينزل
+// ================================================
+(() => {
+  const SYNC = ["nabi-stickers2", "meto-stickers", "nabi-paint2", "meto-macpaint", "fofa-doll3", "meto-doll"];
+  const URL = "https://qpnjpweotjtkxyhznsyr.supabase.co/rest/v1/kv";
+  const KEY = "sb_publishable_N_u0RNDg14qOFw4fZC_exQ_xCDaYJDk";
+  const rawSet = Storage.prototype.setItem;
+
+  // ١) أول ما تفتح الصفحة: نجيب آخر نسخة قبل ما ترسم الستكرات والرسمات
+  try {
+    const x = new XMLHttpRequest();
+    x.open("GET", URL + "?select=key,value&key=in.(" + SYNC.join(",") + ")", false);
+    x.setRequestHeader("apikey", KEY);
+    x.send();
+    if (x.status === 200) JSON.parse(x.responseText).forEach((r) => {
+      try { rawSet.call(localStorage, r.key, r.value); } catch (e) {}
+    });
+  } catch (e) {}
+
+  // ٢) أي حفظ جديد: نرفعه بعد ثانية (عشان ما نرفع مع كل خط في الرسمة)
+  const timers = {};
+  function push(key, value) {
+    clearTimeout(timers[key]);
+    timers[key] = setTimeout(() => {
+      fetch(URL + "?on_conflict=key", {
+        method: "POST",
+        headers: { apikey: KEY, "Content-Type": "application/json", Prefer: "resolution=merge-duplicates" },
+        body: JSON.stringify({ key, value, updated_at: new Date().toISOString() }),
+        keepalive: value.length < 60000,
+      }).catch(() => {});
+    }, 1000);
+  }
+  Storage.prototype.setItem = function (k, v) {
+    rawSet.call(this, k, v);
+    if (this === localStorage && SYNC.includes(k)) push(k, String(v));
+  };
+})();
+
 window.dmStore = (() => {
   // الرسايل اللي who = fofa أو meto بس (رسايل الرسائل لها اسم ثاني)
   const Q = "messages?select=id,who,text,created_at&who=in.(fofa,meto)&order=id.asc";

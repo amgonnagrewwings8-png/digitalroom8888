@@ -37,10 +37,17 @@ window.nabiDB = (() => {
     x.open("GET", URL + "?select=key,value&key=in.(" + SYNC.join(",") + ")", false);
     x.setRequestHeader("apikey", KEY);
     x.send();
-    if (x.status === 200) JSON.parse(x.responseText).forEach((r) => {
-      try { rawSet.call(localStorage, r.key, r.value); } catch (e) {}
-    });
-  } catch (e) {}
+    if (x.status === 200) {
+      const rows = JSON.parse(x.responseText);
+      const have = new Set(rows.map((r) => r.key));
+      rows.forEach((r) => { try { rawSet.call(localStorage, r.key, r.value); } catch (e) {} });
+      // أشياء محفوظة في هالجهاز من قبل وما رفعت: نرفعها الحين
+      setTimeout(() => SYNC.forEach((k) => {
+        const v = localStorage.getItem(k);
+        if (!have.has(k) && v) push(k, v);
+      }), 0);
+    } else console.warn("kv sync", x.status, x.responseText);
+  } catch (e) { console.warn("kv sync", e); }
 
   // ٢) أي حفظ جديد: نرفعه بعد ثانية (عشان ما نرفع مع كل خط في الرسمة)
   const timers = {};

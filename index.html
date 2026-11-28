@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NABI ♡</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Pirata+One&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🚪 شاشة الدخول -->
+<div id="enter-screen">
+  
+  <figure class="wall-art wa1"><img src="enter-art1.jpg" alt=""><figcaption>art by @cursedmaite</figcaption></figure>
+  <figure class="wall-art wa2"><img src="enter-art2.jpg" alt=""></figure>
+  <figure class="wall-art wa3"><img src="enter-art3.jpg" alt=""></figure>
+  <img class="enter-stars" src="enter-stars.png" alt="">
+
+  <div class="door-pic">
+    <img src="enter-door.jpg" alt="">
+    <button id="enter-btn" class="pic-hot hot-enter" type="button" style="left:58.4%;top:64.4%;width:27.2%;height:11.5%" aria-label="enter"></button>
+    <button id="leave-btn" class="pic-hot hot-leave" type="button" style="left:11.5%;top:76.2%;width:28.5%;height:11.4%" aria-label="leave"></button>
+    <span class="leave-say" id="leave-say"></span>
+  </div>
+  <p class="door-hint">🎧 turn your sound on!</p>
+</div>
+
+<!-- 📝 ستيكي نوت تنسحب -->
+<div id="sticky">
+  <div id="sticky-bar">
+    <span>📌 ADD MY BUTTON</span>
+    <button id="sticky-close" aria-label="close">×</button>
+  </div>
+  <div class="sticky-body">
+    <img src="nabi-button.png" alt="NABI" class="my-button">
+    <p>copy this code to link me ♡</p>
+    <textarea id="button-code" readonly rows="4"><a href="https://tonatiuhaug.neocities.org"><img src="https://tonatiuhaug.neocities.org/nabi-button.png" alt="NABI"></a></textarea>
+    <button id="copy-code">copy ✿</button>
+  </div>
+</div>
+
+<div id="container">
+
+  <!-- 🔑 Keychain -->
+  <!-- 🌸 الصور على جوانب صفحة فوفا: حطي اسم الصورة في src -->
+  <div class="f-side f-side-l fofa-only">
+    <img class="fs-photo" data-slot="1" src="fofa-side1.jpg" alt="" style="object-position:50% 35%;left:38.2%;top:1.5%;width:48.8%;height:36.2%">
+    <img class="fs-photo" data-slot="2" src="fofa-side2.jpg" alt="" style="object-position:50% 40%;left:11.8%;top:31.9%;width:49.2%;height:36.6%">
+    <img class="fs-photo" data-slot="3" src="fofa-side3.jpg" alt="" style="object-position:50% 35%;left:36.4%;top:63.7%;width:49.2%;height:35.9%">
+    <img class="fs-frame" src="fofa-frame-strip.png" alt="">
+  </div>
+  <div class="f-side f-side-r fofa-only">
+    <img class="fs-photo" data-slot="4" src="baby-fofa.jpg" alt="" style="object-position:45% 40%;left:19.1%;top:17.2%;width:58.7%;height:69.4%">
+    <img class="fs-frame" src="fofa-frame-heart.png" alt="">
+    <span class="fs-caption">baby fofa 🦋</span>
+  </div>
+  <div class="keychain fofa-only kc-1" title="jingle jingle ♡">
+    <svg class="kc-chain" viewBox="0 0 80 112" aria-hidden="true">
+      <defs>
+        <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffffff"/>
+          <stop offset=".5" stop-color="#c9c3d6"/>
+          <stop offset="1" stop-color="#8f88a3"/>
+        </linearGradient>
+      </defs>
+      <!-- الحلقة -->
+      <circle cx="40" cy="14" r="11" fill="none" stroke="url(#metal)" stroke-width="4"/>
+      <!-- السلسلة -->
+      <ellipse cx="40" cy="30" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="41" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="52" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="63" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="74" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="85" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/>
+      <!-- الماسك -->
+      <rect x="35" y="88" width="10" height="12" rx="3" fill="url(#metal)" stroke="#8f88a3"/>
+      <circle cx="40" cy="106" r="5" fill="none" stroke="url(#metal)" stroke-width="2.5"/>
+      <!-- أقحوانة صغيرة على جنب -->
+      <path d="M44 96q10 4 14 0" stroke="url(#metal)" stroke-width="1.5" fill="none"/>
+      <g transform="translate(62 96)"><g fill="#ffffff" stroke="#f0a6c8" stroke-width="0.60"><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(0.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(20.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(40.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(60.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(80.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(100.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(120.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(140.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(160.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(180.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(200.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(220.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(240.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(260.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(280.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(300.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(320.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(340.0)"/></g><g fill="#ffe3ef"><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(10.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(30.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(50.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(70.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(90.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(110.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(130.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(150.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(170.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(190.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(210.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(230.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(250.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(270.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(290.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(310.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(330.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(350.0)"/></g><circle r="3.30" fill="#d94f8a"/><circle r="2.20" fill="#3b1a28"/><circle cx="2.75" cy="0.00" r="0.33" fill="#ffd84d"/><circle cx="1.94" cy="1.94" r="0.33" fill="#ffd84d"/><circle cx="0.00" cy="2.75" r="0.33" fill="#ffd84d"/><circle cx="-1.94" cy="1.94" r="0.33" fill="#ffd84d"/><circle cx="-2.75" cy="0.00" r="0.33" fill="#ffd84d"/><circle cx="-1.94" cy="-1.94" r="0.33" fill="#ffd84d"/><circle cx="-0.00" cy="-2.75" r="0.33" fill="#ffd84d"/><circle cx="1.94" cy="-1.94" r="0.33" fill="#ffd84d"/></g>
+    </svg>
+    <img src="hirono-charm.png" alt="" class="kc-charm">
+  </div>
+  <div class="keychain fofa-only kc-2" title="♡ ♡ ♡">
+    <svg class="kc-chain" viewBox="0 0 80 112" aria-hidden="true">
+            <!-- الحلقة -->
+      <circle cx="40" cy="14" r="11" fill="none" stroke="url(#metal)" stroke-width="4"/>
+      <!-- السلسلة -->
+      <ellipse cx="40" cy="30" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="41" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="52" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="63" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="74" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="85" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/>
+      <!-- الماسك -->
+      <rect x="35" y="88" width="10" height="12" rx="3" fill="url(#metal)" stroke="#8f88a3"/>
+      <circle cx="40" cy="106" r="5" fill="none" stroke="url(#metal)" stroke-width="2.5"/>
+      <!-- أقحوانة صغيرة على جنب -->
+      <path d="M44 96q10 4 14 0" stroke="url(#metal)" stroke-width="1.5" fill="none"/>
+      <g transform="translate(62 96)"><g fill="#ffffff" stroke="#f0a6c8" stroke-width="0.60"><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(0.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(20.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(40.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(60.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(80.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(100.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(120.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(140.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(160.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(180.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(200.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(220.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(240.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(260.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(280.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(300.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(320.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(340.0)"/></g><g fill="#ffe3ef"><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(10.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(30.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(50.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(70.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(90.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(110.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(130.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(150.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(170.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(190.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(210.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(230.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(250.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(270.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(290.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(310.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(330.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(350.0)"/></g><circle r="3.30" fill="#d94f8a"/><circle r="2.20" fill="#3b1a28"/><circle cx="2.75" cy="0.00" r="0.33" fill="#ffd84d"/><circle cx="1.94" cy="1.94" r="0.33" fill="#ffd84d"/><circle cx="0.00" cy="2.75" r="0.33" fill="#ffd84d"/><circle cx="-1.94" cy="1.94" r="0.33" fill="#ffd84d"/><circle cx="-2.75" cy="0.00" r="0.33" fill="#ffd84d"/><circle cx="-1.94" cy="-1.94" r="0.33" fill="#ffd84d"/><circle cx="-0.00" cy="-2.75" r="0.33" fill="#ffd84d"/><circle cx="1.94" cy="-1.94" r="0.33" fill="#ffd84d"/></g>
+    </svg>
+    <img src="melody-charm.png" alt="" class="kc-charm">
+  </div>
+  <div class="keychain fofa-only kc-3" title="shh... i'm reading">
+    <svg class="kc-chain" viewBox="0 0 80 112" aria-hidden="true">
+            <!-- الحلقة -->
+      <circle cx="40" cy="14" r="11" fill="none" stroke="url(#metal)" stroke-width="4"/>
+      <!-- السلسلة -->
+      <ellipse cx="40" cy="30" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="41" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="52" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="63" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="74" rx="4" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/><ellipse cx="40" cy="85" rx="2" ry="7" fill="none" stroke="url(#metal)" stroke-width="2.5"/>
+      <!-- الماسك -->
+      <rect x="35" y="88" width="10" height="12" rx="3" fill="url(#metal)" stroke="#8f88a3"/>
+      <circle cx="40" cy="106" r="5" fill="none" stroke="url(#metal)" stroke-width="2.5"/>
+      <!-- أقحوانة صغيرة على جنب -->
+      <path d="M44 96q10 4 14 0" stroke="url(#metal)" stroke-width="1.5" fill="none"/>
+      <g transform="translate(62 96)"><g fill="#ffffff" stroke="#f0a6c8" stroke-width="0.60"><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(0.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(20.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(40.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(60.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(80.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(100.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(120.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(140.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(160.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(180.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(200.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(220.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(240.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(260.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(280.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(300.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(320.0)"/><ellipse cx="0" cy="-6.60" rx="1.54" ry="4.40" transform="rotate(340.0)"/></g><g fill="#ffe3ef"><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(10.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(30.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(50.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(70.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(90.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(110.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(130.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(150.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(170.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(190.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(210.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(230.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(250.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(270.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(290.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(310.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(330.0)"/><ellipse cx="0" cy="-4.40" rx="1.10" ry="2.42" transform="rotate(350.0)"/></g><circle r="3.30" fill="#d94f8a"/><circle r="2.20" fill="#3b1a28"/><circle cx="2.75" cy="0.00" r="0.33" fill="#ffd84d"/><circle cx="1.94" cy="1.94" r="0.33" fill="#ffd84d"/><circle cx="0.00" cy="2.75" r="0.33" fill="#ffd84d"/><circle cx="-1.94" cy="1.94" r="0.33" fill="#ffd84d"/><circle cx="-2.75" cy="0.00" r="0.33" fill="#ffd84d"/><circle cx="-1.94" cy="-1.94" r="0.33" fill="#ffd84d"/><circle cx="-0.00" cy="-2.75" r="0.33" fill="#ffd84d"/><circle cx="1.94" cy="-1.94" r="0.33" fill="#ffd84d"/></g>
+    </svg>
+    <img src="reader-charm.png" alt="" class="kc-charm">
+  </div>
+
+  <div id="header">
+    <button id="flip-btn" type="button">soulmate to 🐞 meto</button>
+    <h1 class="fofa-only">NABI</h1>
+    <div class="mito-only mito-title">
+      <span class="candle left"><i></i></span>
+      <h1>Mudangbeolle</h1>
+      <span class="candle right"><i></i></span>
+      <p>무당벌레 · the ladybug's lair</p>
+    </div>
+    <div class="mito-only spiders" aria-hidden="true">
+      <span class="spider s1"><img src="spider.png" alt=""></span><span class="spider s2"><img src="spider.png" alt=""></span><span class="spider s3"><img src="spider.png" alt=""></span>
+    </div>
+  </div>
+
+  <div id="columns" class="fofa-only">
+
+    <!-- العمود اليسار -->
+    <div id="left">
+
+      <div class="box">
+        <h3>Navigation</h3>
+        <div class="inside nav">
+          <h4>♥ me</h4>
+          <a href="#sec-me">about me</a>
+          <a href="#sec-phone">my phone</a>
+          <a href="#sec-letter">letter for meto</a>
+          <h4>♥ my art</h4>
+          <a href="#sec-gallery">gallery</a>
+          <a href="#sec-art">art corner</a>
+          <a href="#sec-paint">paint</a>
+          <h4>♥ for fun</h4>
+          <a href="#sec-dress">dress up</a>
+          <a href="#sec-yuy">yuy the pet</a>
+          <a href="#sec-stickers">stickers</a>
+          <a href="#sec-together">fofa &amp; meto</a>
+          <a href="#" class="nav-meto" id="nav-meto">meto's side 🐞</a>
+        </div>
+      </div>
+
+      <div class="box" id="sec-me">
+        <h3>Me!</h3>
+        <div class="inside profile">
+          <img src="me.png" alt="me">
+          <p class="name">FOFA</p>
+          <p><b>mood:</b> sleepy 4 life (－_－) zzZ</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Jukebox</h3>
+        <div class="inside jukebox">
+          <div class="song-title">♫ <span id="song-name">song</span></div>
+          <div class="controls">
+            <button id="prev">⏮</button>
+            <button id="play">▶</button>
+            <button id="next">⏭</button>
+          </div>
+          <div id="progress"><div id="bar"></div></div>
+          <div class="times"><span id="current">0:00</span><span id="duration">0:00</span></div>
+          <audio id="audio"></audio>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Birthday</h3>
+        <div class="inside bday">
+          <div class="cake">🎂</div>
+          <p>my birthday is <b>4 october</b>!</p>
+          <p id="bday-count">...</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Snapshot</h3>
+        <div class="inside snapshot">
+          <div class="polaroid">
+            <img src="fofa.jpeg" alt="">
+            <p>my fave pic ♡</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="box" id="sec-phone">
+        <h3>Fofa's Phone</h3>
+        <div class="inside phone-wrap">
+          <div class="phone pink" id="fphone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen">
+              <div class="ph-status"><span class="fp-time">00:00</span><span>▮▮▮ 🔋</span></div>
+
+              <button class="ph-view ph-lock on" data-v="lock" type="button">
+                <span class="lock-time fp-time">00:00</span>
+                <span class="lock-date" id="fp-date">...</span>
+                <span class="lock-note">🐞 1 new message from meto</span>
+                <span class="lock-hint">tap to unlock ✧</span>
+              </button>
+
+              <div class="ph-view ph-home" data-v="home">
+                <div class="lib-search">⌕ App Library</div>
+                <div class="lib-card"><span class="lib-title">Suggestions</span><div class="lib-apps"><button type="button" class="ph-app" data-open="photos"><span class="ph-icon" style="color:#ff8fc0"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="currentColor"/><g fill="currentColor" opacity=".85"><ellipse cx="12" cy="6" rx="2.2" ry="3.4"/><ellipse cx="12" cy="18" rx="2.2" ry="3.4"/><ellipse cx="6" cy="12" rx="3.4" ry="2.2"/><ellipse cx="18" cy="12" rx="3.4" ry="2.2"/></g></svg></span><span>photos</span></button><button type="button" class="ph-app" data-open="dms"><span class="ph-icon" style="color:#c9a2ff"><svg viewBox="0 0 24 24"><path d="M4 11.5 20 4l-6.5 16-2.5-6.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 13.5 20 4" stroke="currentColor" stroke-width="2"/></svg></span><span>dms</span></button><button type="button" class="ph-app" data-open="music"><span class="ph-icon" style="color:#ff6b8a"><svg viewBox="0 0 24 24"><path d="M9 17V6l10-2v11" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="17" r="2.5" fill="currentColor"/><circle cx="17" cy="15" r="2.5" fill="currentColor"/></svg></span><span>music</span></button><button type="button" class="ph-app" data-open="notes"><span class="ph-icon" style="color:#ffd27a"><svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="2" fill="currentColor"/><path d="M9 9h6M9 12h6M9 15h4" stroke="#ffc94d" stroke-width="1.6"/></svg></span><span>notes</span></button><button type="button" class="ph-app" data-open="pet"><span class="ph-icon" style="color:#9fd0ff"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="6" fill="currentColor"/><circle cx="10" cy="12" r="1" fill="#6b3a5a"/><circle cx="14" cy="12" r="1" fill="#6b3a5a"/><path d="M7 8q5-6 10 0" stroke="currentColor" stroke-width="2" fill="none"/></svg></span><span>yuy</span></button><button type="button" class="ph-app" data-open="weather"><span class="ph-icon" style="color:#ffc94d"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></g></svg></span><span>weather</span></button></div></div>
+                <div class="ph-widget"><b>fofa</b><span>21 · meto's butterfly 🦋</span></div>
+              </div>
+
+              <div class="ph-view ph-app-view" data-v="photos">
+                <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>photos</b><span></span></div>
+                <div class="ph-grid"><button type="button" class="ph-thumb" data-src="fofa.jpeg"><img src="fofa.jpeg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="mito.jpg"><img src="mito.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="me.png"><img src="me.png" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="meto-g8.jpg"><img src="meto-g8.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="hello.png"><img src="hello.png" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="hoppy.png"><img src="hoppy.png" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="book.png"><img src="book.png" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="cat.jpeg"><img src="cat.jpeg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="frinds.jpeg"><img src="frinds.jpeg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-1.jpg"><img src="album-1.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-2.jpg"><img src="album-2.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-3.jpg"><img src="album-3.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-4.jpg"><img src="album-4.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-5.jpg"><img src="album-5.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-6.jpg"><img src="album-6.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-7.jpg"><img src="album-7.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-8.jpg"><img src="album-8.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb is-video" data-video="album-v1.mp4"><img src="album-v1.jpg" alt="" loading="lazy"><i class="ph-vid">▶</i></button><button type="button" class="ph-thumb is-video" data-video="album-v2.mp4"><img src="album-v2.jpg" alt="" loading="lazy"><i class="ph-vid">▶</i></button></div>
+                <div class="ph-full" hidden><img alt=""><video controls playsinline hidden></video><button type="button" class="ph-x" aria-label="close">✕</button></div>
+              </div>
+
+              <div class="ph-view ph-app-view ph-dm" data-v="dms">
+                <div class="ph-bar dm-bar"><button type="button" class="ph-back">‹</button><span class="dm-who"><img src="mito.jpg" alt=""><span><b>my meowy ☆</b><small>moi.r9</small></span></span><span></span></div>
+                <div class="dm-pin"><span>📌</span><p dir="rtl">فوفا تحب ميتو اكثر شيء بالعالم و ما تبدي عليه شيء ابدًا</p></div>
+                <div class="dm-list"></div>
+                <form class="dm-send"><input maxlength="200" placeholder="message..." aria-label="message"><button type="submit">send</button></form>
+              </div>
+
+              <div class="ph-view ph-app-view" data-v="music">
+                <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>music</b><span></span></div>
+                <div class="ph-music">
+                  <img src="first.png" alt="">
+                  <b>perfect pair</b><span>beabadoobee</span>
+                  <button type="button" class="ph-play">▶</button>
+                </div>
+              </div>
+
+              <div class="ph-view ph-app-view" data-v="notes">
+                <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>notes</b><span></span></div>
+                <div class="ph-notes ios-notes">
+                  <div class="nt-list">
+                    <h5>Notes</h5>
+                    <div class="nt-group"></div>
+                  </div>
+                  <article class="nt-open" hidden>
+                    <button type="button" class="nt-close">‹ Notes</button>
+                    <small class="nt-date"></small>
+                    <h6 dir="auto"></h6>
+                    <div class="nt-body" dir="auto"></div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="ph-view ph-app-view" data-v="pet">
+                <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>yuy</b><span></span></div>
+                <div class="ph-weather ph-yuy"><img src="yuy.png" alt=""><b>yuy misses you</b><span>go feed her on the page 🍓</span></div>
+              </div>
+
+              <div class="ph-view ph-app-view" data-v="weather">
+                <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>weather</b><span></span></div>
+                <div class="ph-weather sunny"><span class="w-ico">☀️</span><b>sunny &amp; pink</b><span>perfect weather to call meto</span></div>
+              </div>
+            </div>
+            <button class="ph-homebar" type="button" aria-label="home"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="box" id="sec-stickers">
+        <h3>Sticker Sheet</h3>
+        <div class="inside stickers-box" data-img="stickers.webp" data-rows="10" data-key="nabi-stickers2" data-side="fofa" data-groups='{"cute":[0,51],"squares":[52,71],"cats":[72,80],"tags":[81,94]}'>
+          <div class="sticker-tabs" id="sticker-tabs"><button type="button" data-g="cute">cute</button><button type="button" data-g="squares">kawaii</button><button type="button" data-g="cats">cats</button><button type="button" data-g="tags">tags</button></div>
+          <div class="sticker-sheet" id="sticker-sheet"></div>
+          <p class="sticker-hint">drag a sticker anywhere on my page ♡<br>double-click a sticker to peel it off</p>
+          <button type="button" class="sticker-clear" id="sticker-clear">peel them all</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- النص -->
+    <div id="main">
+      <div class="box">
+        <h3>Welcome</h3>
+        <div class="inside">
+          <div class="welcome-title">welcome to NABI!</div>
+          <p style="text-align:center">hii and welcome to my lil corner of the internet ✧<br>
+          i made this site to share my art and the things i love (◕‿◕✿)</p>
+        </div>
+      </div>
+    
+      
+      <div class="box">
+        <h3>Currently</h3>
+        <div class="inside currently">
+          <p>🎧 <b>listening:</b> beabadoobee</p>
+          <p>📺 <b>watching:</b> the walking dead</p>
+          <p>📖 <b>reading:</b> لحن الخوف</p>
+          <p>🥤 <b>craving:</b> red bull</p>
+        </div>
+      </div>
+
+      <div class="box" id="sec-letter">
+        <h3>A Letter for Meto</h3>
+        <div class="inside letter-fofa">
+          <button class="envelope pink" id="envelope-fofa" type="button" aria-label="open the letter">
+            <span class="env-flap"></span>
+            <span class="env-seal">🦋</span>
+            <span class="env-paper" id="letter-fofa"></span>
+          </button>
+          <p class="letter-hint" id="letter-fofa-hint">click the seal to open ♡</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Latest Diary</h3>
+        <div class="inside">
+          <div class="post">
+            <small>27/11/2026 · mood: excited</small>
+            <h4>i made a website!!</h4>
+            <p>today i finally started my own site. i learned html, css and even a lil javascript ♡</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="box" id="sec-gallery">
+        <h3>Gallery Preview</h3>
+        <div class="inside gallery-preview">
+          <img src="hello.png" alt="">
+          <img src="hoppy.png" alt="">
+          <img src="book.png" alt="">
+        </div>
+      </div>
+
+      <div class="box" id="sec-art">
+        <h3>Art Corner</h3>
+        <div class="inside art-corner">
+          <figure class="print p1">
+            <img src="fofa-art-clock.jpg" alt="">
+            <figcaption>tick tock, lil friends ✿</figcaption>
+          </figure>
+          <figure class="print p2">
+            <img src="fofa-art-blossom.jpg" alt="">
+            <figcaption>cherry blossom girl 🌸</figcaption>
+          </figure>
+          <figure class="print p3">
+            <img src="fofa-art-fountain.jpg" alt="">
+            <figcaption>the kitty fountain ⛲<small>art by be3el</small></figcaption>
+          </figure>
+          <figure class="print p4">
+            <img src="fofa-art-doves.jpg" alt="">
+            <figcaption>doves at midnight 🕊<small>art by @be3el</small></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="box" id="sec-dress">
+        <h3>Dress Up</h3>
+        <div class="inside">
+          <div class="dollmaker" id="doll-fofa" data-sets="1-10" data-key="fofa-doll3">
+          <div class="doll-stage">
+            <div class="doll-fig">
+              <div class="dl" data-layer="skin"></div>
+            <div class="dl" data-layer="eyes"></div>
+            <div class="dl" data-layer="bottom"></div>
+            <div class="dl" data-layer="shoes"></div>
+            <div class="dl" data-layer="top"></div>
+            <div class="dl" data-layer="hair"></div>
+            </div>
+          </div>
+          <div class="doll-side">
+            <div class="doll-tabs">
+              <button type="button" data-tab="skin">skin</button>
+              <button type="button" data-tab="eyes">eyes</button>
+              <button type="button" data-tab="hair">hair</button>
+              <button type="button" data-tab="top">top</button>
+              <button type="button" data-tab="bottom">bottom</button>
+              <button type="button" data-tab="shoes">shoes</button>
+            </div>
+            <div class="doll-options"></div>
+            <div class="doll-actions">
+              <button type="button" data-act="random">random 🎲</button>
+              <button type="button" data-act="reset">undress</button>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>To-Do List</h3>
+        <div class="inside todo">
+          <p>✅ make my site</p>
+          <p>✅ add a jukebox</p>
+          <p>✅ finish all pages</p>
+          <p>✅ make my own button</p>
+          <p>⬜ make my own blinkie</p>
+          <p>⬜ join a webring</p>
+        </div>
+      </div>
+
+      <div class="box" id="sec-yuy">
+        <h3>Yuy the pet</h3>
+        <div class="inside pet">
+          <div class="pet-stage" id="pet-stage">
+            <div class="cloud c1"></div>
+            <div class="cloud c2"></div>
+            <div class="ground"></div>
+            <svg class="mini-daisy d1" viewBox="0 0 20 20"><g transform="translate(10 10)"><g fill="#ffffff" stroke="#f0a6c8" stroke-width="0.60"><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(0.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(22.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(45.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(67.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(90.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(112.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(135.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(157.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(180.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(202.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(225.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(247.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(270.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(292.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(315.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(337.5)"/></g><g fill="#ffe3ef"><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(11.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(33.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(56.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(78.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(101.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(123.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(146.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(168.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(191.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(213.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(236.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(258.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(281.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(303.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(326.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(348.8)"/></g><circle r="2.85" fill="#d94f8a"/><circle r="1.90" fill="#3b1a28"/></g></svg>
+            <svg class="mini-daisy d2" viewBox="0 0 20 20"><g transform="translate(10 10)"><g fill="#ff8fc0" stroke="#e0457b" stroke-width="0.60"><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(0.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(22.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(45.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(67.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(90.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(112.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(135.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(157.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(180.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(202.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(225.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(247.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(270.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(292.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(315.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(337.5)"/></g><g fill="#ffb3d6"><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(11.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(33.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(56.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(78.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(101.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(123.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(146.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(168.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(191.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(213.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(236.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(258.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(281.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(303.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(326.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(348.8)"/></g><circle r="2.85" fill="#8a4a30"/><circle r="1.90" fill="#4a2418"/></g></svg>
+            <svg class="mini-daisy d3" viewBox="0 0 20 20"><g transform="translate(10 10)"><g fill="#ffffff" stroke="#f0a6c8" stroke-width="0.60"><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(0.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(22.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(45.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(67.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(90.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(112.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(135.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(157.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(180.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(202.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(225.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(247.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(270.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(292.5)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(315.0)"/><ellipse cx="0" cy="-5.70" rx="1.33" ry="3.80" transform="rotate(337.5)"/></g><g fill="#ffe3ef"><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(11.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(33.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(56.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(78.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(101.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(123.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(146.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(168.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(191.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(213.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(236.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(258.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(281.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(303.8)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(326.2)"/><ellipse cx="0" cy="-3.80" rx="0.95" ry="2.09" transform="rotate(348.8)"/></g><circle r="2.85" fill="#d94f8a"/><circle r="1.90" fill="#3b1a28"/></g></svg>
+            <img id="pet" src="yuy.png" alt="Yuy">
+          </div>
+          <p class="pet-mood" id="pet-mood">hi! i'm yuy ♡</p>
+          <div class="pet-bars">
+            <label>🍓 full</label><div class="pet-bar"><i id="bar-food"></i></div>
+            <label>💗 happy</label><div class="pet-bar"><i id="bar-joy"></i></div>
+          </div>
+          <div class="pet-buttons">
+            <button id="pet-feed">feed 🍓</button>
+            <button id="pet-play">play ⭐</button>
+            <button id="pet-pat">pat ♡</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="box" id="sec-paint">
+        <h3>Paint</h3>
+        <div class="inside paint-wrap">
+          <div class="pinkpaint" id="pinkpaint">
+            <canvas id="paint-canvas"></canvas>
+            <button type="button" class="pp-hot pp-tool" data-t="eraser" style="left:1.72%;top:17.09%;width:5.15%;height:6.03%" aria-label="eraser"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="fill" style="left:7.08%;top:17.09%;width:5.15%;height:6.03%" aria-label="fill"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="picker" style="left:1.72%;top:23.12%;width:5.15%;height:6.03%" aria-label="picker"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="pencil" style="left:1.72%;top:29.40%;width:5.15%;height:6.03%" aria-label="pencil"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="brush" style="left:7.08%;top:29.40%;width:5.15%;height:6.03%" aria-label="brush"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="spray" style="left:1.72%;top:35.68%;width:5.15%;height:6.03%" aria-label="spray"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="line" style="left:1.72%;top:41.96%;width:5.15%;height:6.03%" aria-label="line"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="rect" style="left:1.72%;top:48.24%;width:5.15%;height:6.03%" aria-label="rect"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="ellipse" style="left:1.72%;top:54.52%;width:5.15%;height:6.03%" aria-label="ellipse"></button>
+            <button type="button" class="pp-hot pp-tool" data-t="round" style="left:7.08%;top:54.52%;width:5.15%;height:6.03%" aria-label="round"></button>
+            <button type="button" class="pp-hot pp-color" data-c="#ca98fb" style="left:7.51%;top:83.17%;width:3.43%;height:4.02%" aria-label="#ca98fb"></button><button type="button" class="pp-hot pp-color" data-c="#dec4f4" style="left:10.94%;top:83.17%;width:3.43%;height:4.02%" aria-label="#dec4f4"></button><button type="button" class="pp-hot pp-color" data-c="#f1ccdd" style="left:14.38%;top:83.17%;width:3.43%;height:4.02%" aria-label="#f1ccdd"></button><button type="button" class="pp-hot pp-color" data-c="#d0f1ac" style="left:17.81%;top:83.17%;width:3.43%;height:4.02%" aria-label="#d0f1ac"></button><button type="button" class="pp-hot pp-color" data-c="#abeda5" style="left:21.24%;top:83.17%;width:3.43%;height:4.02%" aria-label="#abeda5"></button><button type="button" class="pp-hot pp-color" data-c="#adf6e2" style="left:24.68%;top:83.17%;width:3.43%;height:4.02%" aria-label="#adf6e2"></button><button type="button" class="pp-hot pp-color" data-c="#a0a0f8" style="left:28.11%;top:83.17%;width:3.43%;height:4.02%" aria-label="#a0a0f8"></button><button type="button" class="pp-hot pp-color" data-c="#daaeeb" style="left:31.55%;top:83.17%;width:3.43%;height:4.02%" aria-label="#daaeeb"></button><button type="button" class="pp-hot pp-color" data-c="#fae7d9" style="left:34.98%;top:83.17%;width:3.43%;height:4.02%" aria-label="#fae7d9"></button><button type="button" class="pp-hot pp-color" data-c="#9ef8f8" style="left:38.41%;top:83.17%;width:3.43%;height:4.02%" aria-label="#9ef8f8"></button><button type="button" class="pp-hot pp-color" data-c="#c0d6fb" style="left:41.85%;top:83.17%;width:3.43%;height:4.02%" aria-label="#c0d6fb"></button><button type="button" class="pp-hot pp-color" data-c="#b5d4f1" style="left:45.28%;top:83.17%;width:3.43%;height:4.02%" aria-label="#b5d4f1"></button><button type="button" class="pp-hot pp-color" data-c="#cdb4f8" style="left:48.71%;top:83.17%;width:3.43%;height:4.02%" aria-label="#cdb4f8"></button><button type="button" class="pp-hot pp-color" data-c="#eeddc1" style="left:52.15%;top:83.17%;width:3.43%;height:4.02%" aria-label="#eeddc1"></button><button type="button" class="pp-hot pp-color" data-c="#fcfbf7" style="left:7.51%;top:87.19%;width:3.43%;height:4.02%" aria-label="#fcfbf7"></button><button type="button" class="pp-hot pp-color" data-c="#f1dbff" style="left:10.94%;top:87.19%;width:3.43%;height:4.02%" aria-label="#f1dbff"></button><button type="button" class="pp-hot pp-color" data-c="#fdbfb2" style="left:14.38%;top:87.19%;width:3.43%;height:4.02%" aria-label="#fdbfb2"></button><button type="button" class="pp-hot pp-color" data-c="#fdfcbb" style="left:17.81%;top:87.19%;width:3.43%;height:4.02%" aria-label="#fdfcbb"></button><button type="button" class="pp-hot pp-color" data-c="#ebfdc3" style="left:21.24%;top:87.19%;width:3.43%;height:4.02%" aria-label="#ebfdc3"></button><button type="button" class="pp-hot pp-color" data-c="#bef9ff" style="left:24.68%;top:87.19%;width:3.43%;height:4.02%" aria-label="#bef9ff"></button><button type="button" class="pp-hot pp-color" data-c="#d2cbfe" style="left:28.11%;top:87.19%;width:3.43%;height:4.02%" aria-label="#d2cbfe"></button><button type="button" class="pp-hot pp-color" data-c="#feb4ff" style="left:31.55%;top:87.19%;width:3.43%;height:4.02%" aria-label="#feb4ff"></button><button type="button" class="pp-hot pp-color" data-c="#fafdde" style="left:34.98%;top:87.19%;width:3.43%;height:4.02%" aria-label="#fafdde"></button><button type="button" class="pp-hot pp-color" data-c="#83f9bd" style="left:38.41%;top:87.19%;width:3.43%;height:4.02%" aria-label="#83f9bd"></button><button type="button" class="pp-hot pp-color" data-c="#cafafe" style="left:41.85%;top:87.19%;width:3.43%;height:4.02%" aria-label="#cafafe"></button><button type="button" class="pp-hot pp-color" data-c="#bec7ff" style="left:45.28%;top:87.19%;width:3.43%;height:4.02%" aria-label="#bec7ff"></button><button type="button" class="pp-hot pp-color" data-c="#f5bad0" style="left:48.71%;top:87.19%;width:3.43%;height:4.02%" aria-label="#f5bad0"></button><button type="button" class="pp-hot pp-color" data-c="#f8c99d" style="left:52.15%;top:87.19%;width:3.43%;height:4.02%" aria-label="#f8c99d"></button>
+            <span class="pp-cur" id="pp-cur"></span>
+            <button type="button" class="pp-hot" id="paint-save" style="left:0.6%;top:5.5%;width:5.5%;height:5%" aria-label="file: save"></button>
+            <button type="button" class="pp-hot" id="pp-undo" style="left:7.5%;top:5.5%;width:6%;height:5%" aria-label="edit: undo"></button>
+            <button type="button" class="pp-hot" id="paint-clear" style="left:94.2%;top:1%;width:5%;height:4.6%" aria-label="close: clear"></button>
+            <span class="pp-xy" id="pp-xy">0,0</span>
+            <span class="pp-tip" id="pp-tip">For Help, click Help Topics on the Help Menu.</span>
+          </div>
+          <p class="dk-hint">tools on the left ✎ · <b>File</b> = save · <b>Edit</b> = undo · <b>×</b> = clear</p>
+        </div>
+      </div>
+      </div>
+
+    <!-- العمود اليمين -->
+    <div id="right">
+
+      <div class="box">
+        <h3>Site Stats</h3>
+        <div class="inside" style="text-align:center">
+          you are visitor number
+          <div class="counter"><span>0</span><span>0</span><span>1</span><span>2</span><span>3</span></div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Blinkies</h3>
+        <div class="inside">
+          <div class="blinkie mito-love">🐞 i love meto 🐞</div>
+          <div class="blinkie">♡ i love pink ♡</div>
+          <div class="blinkie blue">☆ html is fun ☆</div>
+          <div class="blinkie yellow">✿ sleepy kid ✿</div>
+          <div class="blinkie purple">🌸 gerbera girl 🌸</div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Buttons</h3>
+        <div class="inside buttons">
+          <div class="btn88 pink">NABI ♡</div>
+          <div class="btn88 blue">made with html</div>
+          <div class="btn88 purple">pastel 4ever</div>
+          <div class="btn88 green">no ai here</div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Updates</h3>
+        <div class="inside">
+          <p><b>28/11</b> new door to our room 🚪💜</p>
+          <p><b>28/11</b> fofa &amp; meto's phones + photo albums 📱</p>
+          <p><b>28/11</b> sticker sheets for both of us 🎀🕷</p>
+          <p><b>28/11</b> dress up dolls + photo dump 👗</p>
+          <p><b>28/11</b> meto's macpaint + new paint ✎</p>
+          <p><b>28/11</b> stories in my notes 📝</p>
+          <p><b>27/11</b> started my site + meto's side 🦋🐞</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Calendar</h3>
+        <div class="inside calendar">
+          <div class="cal-head">
+            <button id="cal-prev">◂</button>
+            <span id="cal-title">month</span>
+            <button id="cal-next">▸</button>
+          </div>
+          <table id="cal-table"></table>
+          <p class="cal-note">🎂 = my birthday!</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Lil Friends</h3>
+        <div class="inside friends">
+          <img src="shortcake.webp" alt="" class="friend-gif">
+          <p>my fave ♡</p>
+        </div>
+      </div>
+
+      <div class="box" id="sec-together">
+        <h3>Together Since</h3>
+        <!-- ✎ غيري التاريخ هنا (سنة-شهر-يوم) -->
+        <div class="inside together" id="together" data-start="2025-08-01">
+          <div class="tg-pair"><span>🦋</span><i>♡</i><span>🐞</span></div>
+          <p class="tg-names">fofa &amp; meto</p>
+          <p class="tg-days"><b id="tg-days">0</b><small>days</small></p>
+          <div class="tg-clock"><span><b id="tg-h">00</b>h</span><span><b id="tg-m">00</b>m</span><span><b id="tg-s">00</b>s</span></div>
+          <p class="tg-since" id="tg-since">since ...</p>
+          <p class="tg-next" id="tg-next"></p>
+        </div>
+
+      <div class="box side-home" id="fofa-side-home">
+        <h3>Photo Dump</h3>
+        <div class="inside side-row"></div>
+      </div>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- 🐞 صفحة ميتو -->
+  <img src="skull-divider.png" alt="" class="skull-divider mito-only">
+  <!-- 🖤 الصور على جوانب صفحة ميتو: حطي اسم الصورة في src -->
+  <div class="m-side m-side-l mito-only">
+    <img class="ms-photo" data-slot="1" src="meto-side1.jpg" alt="" style="object-position:50% 30%;left:17.7%;top:10.7%;width:65.2%;height:24.5%">
+    <img class="ms-photo" data-slot="2" src="meto-side2.jpg" alt="" style="object-position:55% 30%;left:14.3%;top:40.1%;width:69.3%;height:26%">
+    <img class="ms-photo" data-slot="3" src="meto-side3.jpg" alt="" style="object-position:50% 52%;left:15.2%;top:69.7%;width:66.6%;height:24.8%">
+    <img class="ms-frame" src="meto-strip.png" alt="">
+  </div>
+  <div class="m-side m-side-r mito-only">
+    <img class="ms-photo" data-slot="4" src="baby-meto.jpg" alt="" style="object-position:50% 28%;left:3.3%;top:5.7%;width:91.8%;height:75.3%">
+    <img class="ms-frame" src="meto-polaroid.png" alt="">
+    <span class="ms-caption">baby meto 🐞</span>
+  </div>
+  <div id="mito-page" class="mito-only">
+
+    <section class="m-card id-card">
+      <div class="m-label">✦ specimen no. 0603 ✦</div>
+      <img src="mito.jpg" alt="meto" class="id-photo">
+      <h2>METO</h2>
+      <dl>
+        <dt>age</dt><dd>24</dd>
+        <dt>born</dt><dd>3 june</dd>
+        <dt>style</dt><dd>goth</dd>
+        <dt>colours</dt><dd>moss &amp; black</dd>
+        <dt>loves</dt><dd>bugs &amp; fofa</dd>
+        <dt>fave no.</dt><dd>8 ♾ (same as fofa)</dd>
+      </dl>
+    </section>
+
+    <section class="m-card letter-card">
+      <div class="m-label">✦ a letter for fofa ✦</div>
+      <button class="envelope" id="envelope" type="button" aria-label="open the letter">
+        <span class="env-flap"></span>
+        <span class="env-seal">🐞</span>
+        <span class="env-paper" id="letter-meto"></span>
+      </button>
+      <p class="m-hint" id="letter-meto-hint">checking the mailbox...</p>
+      <button class="m-btn" id="write-toggle" type="button">✎ write fofa a letter</button>
+      <form class="write-form" id="write-form" hidden>
+        <textarea id="write-text" rows="6" maxlength="1200" placeholder="dear fofa,&#10;...&#10;love, meto" aria-label="your letter"></textarea>
+        <div class="write-row">
+          <button type="button" class="m-btn ghost" id="write-cancel">cancel</button>
+          <button type="submit" class="m-btn">seal it 🐞</button>
+        </div>
+      </form>
+      <details class="past-letters" id="past-letters" hidden>
+        <summary>past letters (<span id="past-count">0</span>)</summary>
+        <ol id="past-list"></ol>
+      </details>
+    </section>
+
+    <section class="m-card specimen-card">
+      <div class="m-label">✦ meto's bug collection ✦</div>
+      <div class="specimen-box">
+          <figure class="specimen">
+            <img src="bug-ladybug.png" alt="" class="small-bug">
+            <figcaption><b>Coccinella metoensis</b><span>the lair's owner 🐞 · 24 yrs old, loves fofa sooo much</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-butterfly.png" alt="">
+            <figcaption><b>Nabi fofaensis</b><span>nabi means butterfly 🦋 · meto's favourite specimen, forever</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-moth.png" alt="">
+            <figcaption><b>Tyria nocturna</b><span>red &amp; black wings, a goth just like meto</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-greenbeetle.png" alt="">
+            <figcaption><b>Cicindela muscosa</b><span>mossy green beetle, colour of meto's heart</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-blackbeetle.png" alt="">
+            <figcaption><b>Scarabaeus gothica</b><span>dressed in black, every single day</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-dragonfly.png" alt="">
+            <figcaption><b>Anax umbra</b><span>glass wings that catch the candlelight</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-bee.png" alt="">
+            <figcaption><b>Bombus dulcis</b><span>fuzzy, sleepy, a lil bit like fofa</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-snail.png" alt="">
+            <figcaption><b>Helix lenta</b><span>slow &amp; steady, never in a rush</span></figcaption>
+          </figure>
+          <figure class="specimen">
+            <img src="bug-ladybug2.png" alt="" class="small-bug">
+            <figcaption><b>Coccinella minima</b><span>baby ladybug, meto's lil sidekick</span></figcaption>
+          </figure>
+      </div>
+      <p class="m-hint">hover over a specimen to read its tag</p>
+    </section>
+
+    <section class="m-card tarot-card">
+      <div class="m-label">✦ pull a card ✦</div>
+      <button class="tarot" id="tarot" type="button">
+        <span class="tarot-back">🕷</span>
+        <span class="tarot-front"><b id="tarot-title">the ladybug</b><i id="tarot-text">luck crawls your way today</i></span>
+      </button>
+      <p class="m-hint">click the card for your fortune</p>
+    </section>
+
+    <section class="m-card candle-card">
+      <div class="m-label">✦ meto's birthday ✦</div>
+      <div class="big-candle"><i></i><span></span></div>
+      <p class="m-count"><b id="mito-days">...</b> nights until <br>the 3rd of june</p>
+    </section>
+
+    <section class="m-card moon-card">
+      <div class="m-label">✦ tonight's moon ✦</div>
+      <svg id="moon" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <clipPath id="moon-clip"><circle cx="60" cy="60" r="44"/></clipPath>
+          <filter id="moon-soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2"/></filter>
+        </defs>
+        <image href="moon.png" x="16" y="16" width="88" height="88"/>
+        <g clip-path="url(#moon-clip)">
+          <path id="moon-shadow" fill="#050507" opacity=".93" filter="url(#moon-soft)"/>
+        </g>
+      </svg>
+      <p class="moon-name" id="moon-name">...</p>
+      <p class="m-hint" id="moon-note">the moon changes every night, come back tomorrow</p>
+    </section>
+
+    <section class="m-card ouija-card">
+      <div class="m-label">✦ ask the spirits ✦</div>
+      <div class="ouija" id="ouija">
+        <div class="planchette" id="planchette"><i></i></div>
+      </div>
+      <form class="ouija-ask" id="ouija-form">
+        <input id="ouija-q" maxlength="80" placeholder="ask a yes or no question..." aria-label="your question">
+        <button type="submit">ask 🕯</button>
+      </form>
+      <p class="m-hint" id="ouija-msg">the spirits are listening...</p>
+    </section>
+
+    <section class="m-card crystal-card">
+      <div class="m-label">✦ the crystal ball ✦</div>
+      <button class="crystal" id="crystal" type="button" aria-label="look into the crystal ball">
+        <span class="ball">
+          <span class="mist m1"></span><span class="mist m2"></span><span class="mist m3"></span>
+          <span class="vision" id="vision"></span>
+          <span class="glint"></span>
+        </span>
+        <span class="ball-stand"><i></i></span>
+      </button>
+      <p class="m-hint" id="crystal-hint">touch the glass to see what the spirits show</p>
+    </section>
+
+
+    <section class="m-card daily-card">
+      <div class="m-label">✦ bug of the day ✦</div>
+      <img id="daily-img" src="bug-ladybug.png" alt="">
+      <h3 id="daily-name">...</h3>
+      <p id="daily-fact">...</p>
+      <p class="m-hint">a new bug every day</p>
+    </section>
+
+    <section class="m-card gramo-card">
+      <div class="m-label">✦ meto's record player ✦</div>
+      <div class="gramophone" id="gramophone">
+        <img src="turntable.png" alt="record player" id="turntable" class="turntable">
+        <span class="notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i></span>
+      </div>
+      <p class="gramo-title" id="meto-song-name">...</p>
+      <div class="gramo-controls">
+        <button class="m-btn" id="meto-prev" type="button" aria-label="previous">⏮</button>
+        <button class="m-btn" id="meto-play" type="button">▶ play</button>
+        <button class="m-btn" id="meto-next" type="button" aria-label="next">⏭</button>
+      </div>
+      <div class="gramo-bar" id="meto-progress"><i id="meto-bar"></i></div>
+      <audio id="meto-audio"></audio>
+    </section>
+
+    <section class="m-card phone-card">
+      <div class="m-label">✦ meto's phone ✦</div>
+      <div class="phone" id="phone">
+        <div class="ph-notch"></div>
+        <div class="ph-screen">
+          <div class="ph-status"><span id="ph-time">00:00</span><span class="ph-sig"><i></i><i></i><i></i><i></i> <b class="ph-wifi">◠</b> <b class="ph-batt"><em>٣٠</em></b></span></div>
+
+          <button class="ph-view ph-lock on" data-v="lock" type="button" id="ph-lock">
+            <span class="lock-date" id="lock-date">...</span>
+            <span class="lock-time" id="lock-time">00:00</span>
+            <span class="lock-note" dir="rtl">🐞 رسالة جديدة من فوفا 🦋</span>
+            <span class="lock-tools"><i class="lock-cam"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z" fill="#fff"/><circle cx="12" cy="13" r="3.4" fill="#222"/></svg></i><i class="lock-hint">اضغطي للفتح</i><i class="lock-torch"><svg viewBox="0 0 24 24"><path d="M8 3h8v4l-2 3v11h-4V10L8 7z" fill="#fff"/><circle cx="12" cy="14" r="1" fill="#222"/></svg></i></span>
+          </button>
+
+          <div class="ph-view ph-home" data-v="home">
+            <div class="ph-apps" dir="rtl"><button type="button" class="ph-app" data-open="photos"><span class="ph-icon" style="background:#fff"><svg viewBox="0 0 24 24"><g opacity=".9"><ellipse cx="12" cy="6.5" rx="2.4" ry="3.6" fill="#f7b32b"/><ellipse cx="12" cy="17.5" rx="2.4" ry="3.6" fill="#4a90e2"/><ellipse cx="6.5" cy="12" rx="3.6" ry="2.4" fill="#e94b8a"/><ellipse cx="17.5" cy="12" rx="3.6" ry="2.4" fill="#5ac15a"/></g></svg></span><span>الصور</span></button><button type="button" class="ph-app" data-open="notes"><span class="ph-icon" style="background:linear-gradient(#ffd84d 0 26%,#fff 26%)"><svg viewBox="0 0 24 24"><path d="M5 11h14M5 15h14M5 19h14" stroke="#d9d9de" stroke-width="1"/></svg></span><span>الملاحظات</span></button><button type="button" class="ph-app" data-open="clock"><span class="ph-icon" style="background:#0d0c0e"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="#fff"/><path d="M12 6.5V12l3.5 2" stroke="#0d0c0e" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="12" cy="12" r="1" fill="#e94b4b"/></svg></span><span>الساعة</span></button><button type="button" class="ph-app" data-open="weather"><span class="ph-icon" style="background:linear-gradient(#4a8fe2,#1d5fc4)"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2" fill="#ffd84d"/><path d="M8 17h9a3 3 0 0 0 0-6 4.5 4.5 0 0 0-8.6-.6A3.2 3.2 0 0 0 8 17z" fill="#fff"/></svg></span><span>الطقس</span></button></div>
+            <span class="ph-search" dir="rtl">⌕ بحث</span>
+            <div class="ph-dock" dir="rtl"><button type="button" class="ph-app" data-open="dms"><span class="ph-icon" style="background:linear-gradient(#6fe07a,#2fb84a)"><svg viewBox="0 0 24 24"><path d="M12 5c-4.4 0-8 2.9-8 6.4 0 2 1.2 3.8 3 5l-.8 2.8 3.3-1.7c.8.2 1.6.3 2.5.3 4.4 0 8-2.9 8-6.4S16.4 5 12 5z" fill="#fff"/></svg></span><i class="ph-badge">٨</i><span>الرسائل</span></button><button type="button" class="ph-app" data-open="music"><span class="ph-icon" style="background:linear-gradient(#2a2a2e,#0d0c0e)"><svg viewBox="0 0 24 24"><path d="M9 17V6l10-2v11" fill="none" stroke="#6fe07a" stroke-width="2"/><circle cx="7" cy="17" r="2.5" fill="#6fe07a"/><circle cx="17" cy="15" r="2.5" fill="#6fe07a"/></svg></span><span>الموسيقى</span></button></div>
+          </div>
+
+          <div class="ph-view ph-app-view" data-v="photos">
+            <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>photos</b><span></span></div>
+            <div class="ph-grid"><button type="button" class="ph-thumb" data-src="fofa.jpeg"><img src="fofa.jpeg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="mito.jpg"><img src="mito.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="meto-g8.jpg"><img src="meto-g8.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="meto-g7.jpg"><img src="meto-g7.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="me.png"><img src="me.png" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="meto-g1.jpg"><img src="meto-g1.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="meto-g2.jpg"><img src="meto-g2.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="meto-g3.jpg"><img src="meto-g3.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="meto-g5.jpg"><img src="meto-g5.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-1.jpg"><img src="album-1.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-2.jpg"><img src="album-2.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-3.jpg"><img src="album-3.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-4.jpg"><img src="album-4.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-5.jpg"><img src="album-5.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-6.jpg"><img src="album-6.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-7.jpg"><img src="album-7.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb" data-src="album-8.jpg"><img src="album-8.jpg" alt="" loading="lazy"></button><button type="button" class="ph-thumb is-video" data-video="album-v1.mp4"><img src="album-v1.jpg" alt="" loading="lazy"><i class="ph-vid">▶</i></button><button type="button" class="ph-thumb is-video" data-video="album-v2.mp4"><img src="album-v2.jpg" alt="" loading="lazy"><i class="ph-vid">▶</i></button></div>
+            <div class="ph-full" id="ph-full" hidden><img id="ph-full-img" alt=""><video controls playsinline hidden></video><button type="button" class="ph-x" aria-label="close">✕</button></div>
+          </div>
+
+          <div class="ph-view ph-app-view ph-dm" data-v="dms">
+            <div class="ph-bar dm-bar"><button type="button" class="ph-back">‹</button><span class="dm-who"><img src="goldie.jpg" alt=""><span><b>✼ Goldie ✼ <i class="dm-chev">›</i></b><small>1letdown</small></span></span><span class="dm-icons"><svg viewBox="0 0 24 24"><path d="M6 4l3 1 1 4-2 1a11 11 0 0 0 6 6l1-2 4 1 1 3c-1 2-3 2-5 1C10 17 7 14 5 9 4 7 4 5 6 4z" fill="none" stroke="#fff" stroke-width="1.6"/></svg><svg viewBox="0 0 24 24"><rect x="3" y="7" width="12" height="10" rx="2.5" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M15 11l5-3v8l-5-3" fill="none" stroke="#fff" stroke-width="1.6"/></svg></span></div>
+            <div class="dm-list" id="dm-list"></div>
+            <form class="dm-send" id="dm-send"><span class="dm-cam"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z" fill="#fff"/><circle cx="12" cy="13" r="3.4" fill="#6b6646"/></svg></span><input id="dm-input" maxlength="200" placeholder="مراسلة..." aria-label="message" dir="auto"><button type="submit">إرسال</button></form>
+          </div>
+
+          <div class="ph-view ph-app-view" data-v="music">
+            <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>music</b><span></span></div>
+            <div class="ph-music">
+              <img src="turntable.png" alt="">
+              <b>black friday</b><span>tom odell</span>
+              <button type="button" class="ph-play" id="ph-play">▶</button>
+            </div>
+          </div>
+
+          <div class="ph-view ph-app-view" data-v="notes">
+            <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>notes</b><span></span></div>
+            <div class="ph-notes">
+              <h5>things i love about fofa</h5>
+              <ul><li>her sleepy face</li><li>how she says goodnight</li><li>the way she loves pink</li><li>she made us a whole website</li><li>literally everything ♾</li></ul>
+              <p class="sample-note">sample note ✎ tell claude what meto would write</p>
+            </div>
+          </div>
+
+          <div class="ph-view ph-app-view" data-v="clock">
+            <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>the witching hour</b><span></span></div>
+            <div class="ph-clock">
+              <p class="witch-time" id="witch-time">00:00</p>
+              <p class="witch-left" id="witch-left">...</p>
+              <svg class="bat" viewBox="0 0 60 24" aria-hidden="true"><path d="M30 8c-2-4-6-4-6 0-4-6-12-6-16-2 6 0 8 4 8 8 4-4 8-2 10 2 2-2 2-4 4-4s2 2 4 4c2-4 6-6 10-2 0-4 2-8 8-8-4-4-12-4-16 2 0-4-4-4-6 0z" fill="#d8d0c0"/></svg>
+            </div>
+          </div>
+
+          <div class="ph-view ph-app-view" data-v="weather">
+            <div class="ph-bar"><button type="button" class="ph-back">‹</button><b>weather</b><span></span></div>
+            <div class="ph-weather"><span class="w-ico">🌧</span><b>stormy</b><span>perfect weather to stay in with fofa</span></div>
+          </div>
+        </div>
+        <button class="ph-homebar" type="button" id="ph-homebar" aria-label="home"></button>
+      </div>
+    </section>
+
+    <section class="m-card book-card">
+      <div class="m-label">✦ meto's book of spells ✦</div>
+      <div class="spellbook" id="spellbook">
+        <div class="book-cover-l"></div>
+        <div class="book-pages">
+          <div class="page on" data-i="0"><h4>a spell for love</h4><p>take one ladybug's wish,<br>the light of a waning moon,<br>and the name of a butterfly.<br>whisper <i>fofa</i> three times.<br>she will always come back.</p><small>✦ 1 ✦</small></div>
+          <div class="page" data-i="1"><h4>a spell for sleep</h4><p>a black cat on the bed,<br>the rain against the glass,<br>a song by tom odell.<br>close your eyes, little bug.</p><small>✦ 2 ✦</small></div>
+          <div class="page" data-i="2"><h4>a spell against sadness</h4><p>eight drops of moonlight,<br>one letter from someone who loves you,<br>read it twice.<br>the sadness will crawl away.</p><small>✦ 3 ✦</small></div>
+          <div class="page" data-i="3"><h4>a spell for courage</h4><p>wear your darkest rings,<br>your heaviest boots,<br>and the face of your mask.<br>nothing can scare a goth.</p><small>✦ 4 ✦</small></div>
+          <div class="page" data-i="4"><h4>a spell for luck</h4><p>find a ladybug,<br>count her spots,<br>and make that many wishes.<br>the eighth one comes true.</p><small>✦ 5 ✦</small></div>
+          <div class="page" data-i="5"><h4>a spell for forever</h4><p>two names, sewn together<br>with spider silk.<br><i>nabi</i> & <i>mudangbeolle</i>,<br>one butterfly, one ladybug,<br>one little website.</p><small>✦ 6 ✦</small></div>
+        </div>
+      </div>
+      <div class="write-row">
+        <button class="m-btn ghost" id="spell-prev" type="button">◂ back</button>
+        <button class="m-btn" id="spell-next" type="button">turn the page ▸</button>
+      </div>
+    </section>
+
+    <section class="m-card rain-card">
+      <div class="m-label">✦ a stormy night ✦</div>
+      <div class="storm" id="storm">
+        <canvas id="rain-canvas"></canvas>
+        <span class="candle-glow"></span>
+        <div class="flash" id="flash"></div>
+      </div>
+      <p class="m-hint" id="storm-hint">click the window for lightning ⚡</p>
+    </section>
+
+    <section class="m-card dress-card">
+      <div class="m-label">✦ dress up meto ✦</div>
+      <div class="dollmaker goth" id="doll-meto" data-sets="11-15" data-key="meto-doll">
+          <div class="doll-stage">
+            <div class="doll-fig">
+              <div class="dl" data-layer="skin"></div>
+            <div class="dl" data-layer="eyes"></div>
+            <div class="dl" data-layer="bottom"></div>
+            <div class="dl" data-layer="shoes"></div>
+            <div class="dl" data-layer="top"></div>
+            <div class="dl" data-layer="hair"></div>
+            </div>
+          </div>
+          <div class="doll-side">
+            <div class="doll-tabs">
+              <button type="button" data-tab="skin">skin</button>
+              <button type="button" data-tab="eyes">eyes</button>
+              <button type="button" data-tab="hair">hair</button>
+              <button type="button" data-tab="top">top</button>
+              <button type="button" data-tab="bottom">bottom</button>
+              <button type="button" data-tab="shoes">shoes</button>
+            </div>
+            <div class="doll-options"></div>
+            <div class="doll-actions">
+              <button type="button" data-act="random">random 🎲</button>
+              <button type="button" data-act="reset">undress</button>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="m-card sticker-card">
+      <div class="m-label">✦ meto's sticker stash ✦</div>
+      <div class="stickers-box goth" data-img="meto-stickers.webp" data-rows="9" data-key="meto-stickers" data-side="mito" data-groups='{"cats":[0,12],"goth":[13,32],"lace":[33,47],"tape":[48,55],"dark":[56,88]}'>
+        <div class="sticker-tabs"><button type="button" data-g="cats">cats</button><button type="button" data-g="goth">goth</button><button type="button" data-g="lace">lace</button><button type="button" data-g="tape">tape</button><button type="button" data-g="dark">dark</button></div>
+        <div class="sticker-sheet"></div>
+        <p class="sticker-hint">drag one onto my page 🕷<br>double-click to peel it off</p>
+        <button type="button" class="sticker-clear">peel them all</button>
+      </div>
+    </section>
+
+    <section class="m-card story-card">
+      <div class="m-label">✦ meto's macpaint ✦</div>
+      <div class="macpaint" id="macpaint">
+        <canvas id="mp-canvas" style="left:16.04%;top:20.73%;width:80.04%;height:63.47%"></canvas>
+        <button type="button" class="mp-hot mp-tool" data-t="lasso" style="left:3.73%;top:16.06%;width:4.48%;height:4.92%" aria-label="lasso"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="select" style="left:8.58%;top:16.06%;width:4.48%;height:4.92%" aria-label="select"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="hand" style="left:3.73%;top:21.24%;width:4.48%;height:5.70%" aria-label="hand"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="text" style="left:8.58%;top:21.24%;width:4.48%;height:5.70%" aria-label="text"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="fill" style="left:3.73%;top:27.20%;width:4.48%;height:5.70%" aria-label="fill"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="spray" style="left:8.58%;top:27.20%;width:4.48%;height:5.70%" aria-label="spray"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="brush" style="left:3.73%;top:33.16%;width:4.48%;height:5.44%" aria-label="brush"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="pencil" style="left:8.58%;top:33.16%;width:4.48%;height:5.44%" aria-label="pencil"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="line" style="left:3.73%;top:39.38%;width:4.48%;height:5.44%" aria-label="line"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="eraser" style="left:8.58%;top:39.38%;width:4.48%;height:5.44%" aria-label="eraser"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="rect" style="left:3.73%;top:45.08%;width:4.48%;height:5.70%" aria-label="rect"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="frect" style="left:8.58%;top:45.08%;width:4.48%;height:5.70%" aria-label="frect"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="rrect" style="left:3.73%;top:51.04%;width:4.48%;height:5.44%" aria-label="rrect"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="frrect" style="left:8.58%;top:51.04%;width:4.48%;height:5.44%" aria-label="frrect"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="oval" style="left:3.73%;top:56.48%;width:4.48%;height:5.96%" aria-label="oval"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="foval" style="left:8.58%;top:56.48%;width:4.48%;height:5.96%" aria-label="foval"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="heart" style="left:3.73%;top:62.69%;width:4.48%;height:5.70%" aria-label="heart"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="fheart" style="left:8.58%;top:62.69%;width:4.48%;height:5.70%" aria-label="fheart"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="free" style="left:3.73%;top:68.65%;width:4.48%;height:5.44%" aria-label="free"></button>
+        <button type="button" class="mp-hot mp-tool" data-t="ffree" style="left:8.58%;top:68.65%;width:4.48%;height:5.44%" aria-label="ffree"></button>
+        <button type="button" class="mp-hot mp-w" data-w="1" style="left:4.10%;top:78.24%;width:8.96%;height:3.11%" aria-label="line 1"></button><button type="button" class="mp-hot mp-w" data-w="1" style="left:4.10%;top:81.35%;width:8.96%;height:3.11%" aria-label="line 1"></button><button type="button" class="mp-hot mp-w" data-w="3" style="left:4.10%;top:84.46%;width:8.96%;height:3.11%" aria-label="line 3"></button><button type="button" class="mp-hot mp-w" data-w="5" style="left:4.10%;top:87.56%;width:8.96%;height:3.11%" aria-label="line 5"></button><button type="button" class="mp-hot mp-w" data-w="8" style="left:4.10%;top:90.67%;width:8.96%;height:4.15%" aria-label="line 8"></button>
+        <button type="button" class="mp-pat" data-p="0" style="left:50.88%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="1" style="left:54.74%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="2" style="left:58.60%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="3" style="left:62.46%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="4" style="left:66.32%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="5" style="left:70.19%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="6" style="left:74.05%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="7" style="left:77.91%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="8" style="left:81.77%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="9" style="left:85.63%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="10" style="left:89.50%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="11" style="left:93.36%;top:88.34%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="12" style="left:23.82%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="13" style="left:27.69%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="14" style="left:31.55%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="15" style="left:35.41%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="16" style="left:39.27%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="17" style="left:43.13%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="18" style="left:47.00%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="19" style="left:50.86%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="20" style="left:54.72%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="21" style="left:58.58%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="22" style="left:62.44%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="23" style="left:66.31%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="24" style="left:70.17%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="25" style="left:74.03%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="26" style="left:77.89%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="27" style="left:81.75%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="28" style="left:85.62%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="29" style="left:89.48%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button><button type="button" class="mp-pat" data-p="30" style="left:93.34%;top:92.75%;width:3.45%;height:3.63%" aria-label="pattern"></button>
+        <span class="mp-cur" id="mp-cur" style="left:16.98%;top:89.90%;width:5.41%;height:5.44%"></span>
+        <span class="mp-check" id="mp-check">✔</span>
+        <button type="button" class="mp-hot" id="mp-save" style="left:8.21%;top:7.77%;width:5.22%;height:4.66%" aria-label="file: save"></button>
+        <button type="button" class="mp-hot" id="mp-undo" style="left:14.93%;top:7.77%;width:5.60%;height:4.66%" aria-label="edit: undo"></button>
+        <button type="button" class="mp-hot" id="mp-clear" style="left:22.39%;top:7.77%;width:10.82%;height:4.66%" aria-label="goodies: clear"></button>
+        <input class="mp-text" id="mp-text" maxlength="60" hidden aria-label="text">
+      </div>
+      <p class="m-hint">File = save · Edit = undo · Goodies = clear · pick a pattern at the bottom ▦</p>
+    </section>
+
+    <section class="m-card gallery-card">
+      <div class="m-label">✦ meto's gallery ✦</div>
+      <div class="frame-wall">
+        <button class="frame f1" type="button" data-full="meto-g1.jpg" data-cap="the mask">
+          <img src="meto-g1.jpg" alt="" loading="lazy">
+          <span>the mask</span>
+        </button>
+        <button class="frame f2" type="button" data-full="meto-g2.jpg" data-cap="sun &amp; moon">
+          <img src="meto-g2.jpg" alt="" loading="lazy">
+          <span>sun &amp; moon</span>
+        </button>
+        <button class="frame f3" type="button" data-full="meto-g3.jpg" data-cap="the orange moon">
+          <img src="meto-g3.jpg" alt="" loading="lazy">
+          <span>the orange moon</span>
+        </button>
+        <button class="frame f0" type="button" data-full="meto-g4.jpg" data-cap="lost in the maze">
+          <img src="meto-g4.jpg" alt="" loading="lazy">
+          <span>lost in the maze</span>
+        </button>
+        <button class="frame f1" type="button" data-full="meto-g5.jpg" data-cap="blue wings">
+          <img src="meto-g5.jpg" alt="" loading="lazy">
+          <span>blue wings</span>
+        </button>
+        <button class="frame f2" type="button" data-full="meto-g6.jpg" data-cap="hirono graduates">
+          <img src="meto-g6.jpg" alt="" loading="lazy">
+          <span>hirono graduates</span>
+        </button>
+        <button class="frame wide f3" type="button" data-full="meto-g7.jpg" data-cap="our board ♡">
+          <img src="meto-g7.jpg" alt="" loading="lazy">
+          <span>our board ♡</span>
+        </button>
+        <button class="frame f0" type="button" data-full="meto-g8.jpg" data-cap="fofa's wife 💍">
+          <img src="meto-g8.jpg" alt="" loading="lazy">
+          <span>fofa's wife 💍</span>
+        </button>
+      </div>
+      <p class="m-hint">click a frame to look closer</p>
+    </section>
+
+    <section class="m-card side-home" id="meto-side-home">
+      <div class="m-label">✦ photo booth ✦</div>
+      <div class="side-row"></div>
+    </section>
+  </div>
+  <div class="cat-strip mito-only" id="cat-strip">
+    <img src="cats-strip.png" alt="three lil cats">
+    <button class="cat-spot c1" type="button" aria-label="pet the cat"></button>
+    <button class="cat-spot c2" type="button" aria-label="pet the cat"></button>
+    <button class="cat-spot c3" type="button" aria-label="pet the cat"></button>
+    <p class="m-hint">the lair's cats · pet them ✧</p>
+  </div>
+  <img src="skull-divider.png" alt="" class="skull-divider small mito-only">
+  <div class="lightbox mito-only" id="lightbox" hidden>
+    <button class="lb-close" id="lb-close" type="button" aria-label="close">×</button>
+    <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  </div>
+  <div id="mito-footer" class="mito-only">© 2026 MUDANGBEOLLE 🕷 the other half of NABI 🦋</div>
+
+  <div id="footer" class="fofa-only">© 2026 NABI ♡ · banner art by Soup <a href="secret.html" class="secret-link" title="">✿</a></div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="glitter.js"></script>
+<script src="dm-store.js"></script>
+<script src="extras.js"></script>
+<script src="flip.js"></script>
+<script src="mito.js"></script>
+<script src="letters.js"></script>
+<script src="fofa-phone.js"></script>
+<script src="dollmaker.js"></script>
+<script src="fofa-boxes.js"></script>
+<script src="meto-paint.js"></script>
+</body>
+</html>

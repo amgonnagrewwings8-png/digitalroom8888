@@ -2547,3 +2547,18 @@ body.mito .wishjar .jar-body { top: 24%; bottom: 20%; left: 16%; right: 16%; bor
 .wishjar .jar-count { color: #fff; text-shadow: 0 0 4px #c2457f, 0 0 8px #e0457b; }
 body.mito .wishjar .jar-count { color: #2b2024; text-shadow: 0 0 6px #fff; }
 .wishjar .jar-papers b { width: 18px; height: 11px; }
+
+/* الجرات بالصور: بوشن وردي لفوفا، وقبة زجاج لميتو */
+.jar { width: 140px; }
+.jar-lid { display: none; }
+.jar-body { height: auto; aspect-ratio: 264 / 420; border: 0; border-radius: 0; background: url("jar-fofa.png") center / contain no-repeat; overflow: visible; }
+.jar-body::after { content: none; }
+.jar-papers { position: absolute; left: 14%; right: 14%; top: 40%; bottom: 6%; }
+.jar-count { top: 62%; color: #fff; text-shadow: 0 0 6px #c2457f, 0 0 2px #c2457f; }
+body.mito .jar { width: 130px; }
+body.mito .jar-body { aspect-ratio: 223 / 420; background-image: url("jar-meto.png"); border: 0; }
+body.mito .jar-papers { left: 18%; right: 18%; top: 30%; bottom: 20%; }
+body.mito .jar-count { top: 52%; color: #e9a3c0; text-shadow: 0 0 8px #000; }
+.jar-papers { top: 42%; bottom: 14%; left: 18%; right: 18%; }
+.jar-count { top: 50%; }
+body.mito .jar-count { color: #f4e9f0; text-shadow: 0 0 6px #8b1e2d, 0 0 2px #000; }

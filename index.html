@@ -143,6 +143,8 @@
           <a href="#sec-yuy">yuy the pet</a>
           <a href="#sec-stickers">stickers</a>
           <a href="#sec-together">fofa &amp; meto</a>
+          <a href="#sec-jar">wish jar</a>
+          <a href="#sec-capsule">time capsule</a>
           <a href="#" class="nav-meto" id="nav-meto">meto's side 🐞</a>
         </div>
       </div>
@@ -527,6 +529,36 @@
           <p class="tg-since" id="tg-since">since ...</p>
           <p class="tg-next" id="tg-next"></p>
         </div>
+
+      <div class="box" id="sec-jar">
+        <h3>Wish Jar</h3>
+        <div class="inside">
+        <div class="wishjar" data-side="fofa">
+          <div class="jar">
+            <div class="jar-lid"></div>
+            <div class="jar-body"><div class="jar-papers"></div><span class="jar-count">0</span></div>
+          </div>
+          <form class="jar-form"><input maxlength="80" placeholder="a wish for us two..." dir="auto" aria-label="wish"><button type="submit">drop in ♡</button></form>
+          <ul class="jar-list"></ul>
+          <p class="jar-hint">tap a wish when you do it ✓</p>
+        </div>
+        </div>
+      </div>
+
+      <div class="box" id="sec-capsule">
+        <h3>Time Capsule</h3>
+        <div class="inside">
+        <div class="capsule" data-side="fofa">
+          <div class="cap-list"></div>
+          <button type="button" class="cap-new">✎ write a letter to the future</button>
+          <form class="cap-form" hidden>
+            <textarea maxlength="2000" rows="5" placeholder="dear meto..." dir="auto" aria-label="letter"></textarea>
+            <label>open on <input type="date" required></label>
+            <div class="cap-btns"><button type="submit">seal it 🔒</button><button type="button" class="cap-cancel">cancel</button></div>
+          </form>
+        </div>
+        </div>
+      </div>
 
       <div class="box side-home" id="fofa-side-home">
         <h3>Photo Dump</h3>
@@ -928,6 +960,32 @@
       <p class="m-hint">click a frame to look closer</p>
     </section>
 
+    <section class="m-card jar-card">
+      <div class="m-label">✦ our wish jar ✦</div>
+      <div class="wishjar" data-side="mito">
+          <div class="jar">
+            <div class="jar-lid"></div>
+            <div class="jar-body"><div class="jar-papers"></div><span class="jar-count">0</span></div>
+          </div>
+          <form class="jar-form"><input maxlength="80" placeholder="a wish for us..." dir="auto" aria-label="wish"><button type="submit">drop in 🕯</button></form>
+          <ul class="jar-list"></ul>
+          <p class="jar-hint">tap a wish when you do it ✓</p>
+        </div>
+    </section>
+
+    <section class="m-card capsule-card">
+      <div class="m-label">✦ time capsule ✦</div>
+      <div class="capsule" data-side="mito">
+          <div class="cap-list"></div>
+          <button type="button" class="cap-new">✎ write a letter to the future</button>
+          <form class="cap-form" hidden>
+            <textarea maxlength="2000" rows="5" placeholder="dear fofa..." dir="auto" aria-label="letter"></textarea>
+            <label>open on <input type="date" required></label>
+            <div class="cap-btns"><button type="submit">seal it 🕯</button><button type="button" class="cap-cancel">cancel</button></div>
+          </form>
+        </div>
+    </section>
+
     <section class="m-card side-home" id="meto-side-home">
       <div class="m-label">✦ photo booth ✦</div>
       <div class="side-row"></div>
@@ -962,5 +1020,6 @@
 <script src="dollmaker.js"></script>
 <script src="fofa-boxes.js"></script>
 <script src="meto-paint.js"></script>
+<script src="together.js"></script>
 </body>
 </html>

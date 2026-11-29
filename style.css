@@ -2479,3 +2479,60 @@ html { scroll-behavior: smooth; }
   .page h4 { font-size: 19px; margin-bottom: 6px; }
   .page p { font-size: 12.5px; line-height: 1.45; }
 }
+
+/* ===== 🫙 جرة الأمنيات ===== */
+.wishjar { text-align: center; }
+.jar { position: relative; width: 120px; margin: 4px auto 10px; }
+.jar-lid { height: 16px; margin: 0 18px; border-radius: 6px 6px 2px 2px; background: repeating-linear-gradient(90deg, #ff9cc6 0 8px, #ffb6d5 8px 16px); box-shadow: 0 2px 0 #e0457b55; }
+.jar-body { position: relative; height: 130px; border: 3px solid #ffd0e5; border-top-width: 6px; border-radius: 18px 18px 30px 30px; background: linear-gradient(90deg, #ffffff99, #fff6fa55 40%, #ffffff99); overflow: hidden; }
+.jar-body::after { content: ""; position: absolute; left: 12px; top: 10px; width: 8px; height: 70px; border-radius: 6px; background: #ffffffcc; }
+.jar-papers b { position: absolute; left: var(--x); top: var(--y); width: 20px; height: 12px; margin: -6px 0 0 -10px; border-radius: 3px; transform: rotate(var(--r)); box-shadow: 0 1px 0 #0002; }
+.jar-papers .pf { background: #ffb6d5; }
+.jar-papers .pm { background: #9fb98a; }
+.jar-count { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); font: 26px "Pixelify Sans", sans-serif; color: #e0457b; text-shadow: 0 0 6px #fff, 0 0 6px #fff; }
+.wishjar.plop .jar { animation: plop 0.5s; }
+@keyframes plop { 30% { transform: scale(1.08, 0.94); } 60% { transform: scale(0.97, 1.04); } }
+.jar-form { display: flex; gap: 4px; }
+.jar-form input { flex: 1; min-width: 0; font: inherit; font-size: 13px; padding: 5px 8px; border: 2px solid #ffd0e5; border-radius: 10px; }
+.jar-form button, .cap-new, .cap-btns button { font: inherit; font-size: 12px; padding: 4px 10px; border: 2px solid #ffb6d5; border-radius: 10px; background: #fff; color: #c2457f; cursor: pointer; }
+.jar-list { list-style: none; margin: 8px 0 0; padding: 0; max-height: 170px; overflow-y: auto; text-align: start; }
+.wish { display: flex; gap: 6px; align-items: baseline; padding: 4px 6px; border-bottom: 1px dashed #ffd0e5; font-size: 13px; cursor: pointer; }
+.wish i { font-style: normal; flex: none; }
+.wish.done span { text-decoration: line-through; opacity: 0.55; }
+.wish:hover { background: #fff0f6; }
+.jar-hint { margin: 6px 0 0; font-size: 10.5px; opacity: 0.7; }
+
+/* ===== ⏳ الكبسولة الزمنية ===== */
+.capsule { text-align: center; }
+.cap-list { display: grid; gap: 6px; margin-bottom: 8px; text-align: start; }
+.cap-empty { margin: 4px 0; font-size: 12px; opacity: 0.7; text-align: center; }
+.cap-item { display: flex; gap: 8px; align-items: flex-start; padding: 7px 9px; border-radius: 12px; background: #fff6fa; border: 2px dashed #ffd0e5; cursor: pointer; }
+.cap-item.ready { border-style: solid; border-color: #ff9cc6; background: #fff; }
+.cap-item.nope { animation: pic-nope 0.4s; }
+.cap-icon { font-size: 20px; }
+.cap-item b { display: block; font-size: 12.5px; color: #c2457f; }
+.cap-item small { display: block; font-size: 10.5px; opacity: 0.8; }
+.cap-body { margin: 6px 0 0; font-size: 13px; line-height: 1.6; white-space: pre-line; }
+.cap-form { margin-top: 8px; display: grid; gap: 6px; text-align: start; }
+.cap-form textarea { font: inherit; font-size: 13px; padding: 8px; border: 2px solid #ffd0e5; border-radius: 10px; resize: vertical; }
+.cap-form label { font-size: 12px; display: flex; gap: 6px; align-items: center; }
+.cap-form input[type=date] { font: inherit; font-size: 12px; padding: 3px 6px; border: 2px solid #ffd0e5; border-radius: 8px; }
+.cap-btns { display: flex; gap: 6px; justify-content: center; }
+
+/* نسخة ميتو */
+.jar-card, .capsule-card { grid-column: span 1; }
+body.mito .jar-lid { background: repeating-linear-gradient(90deg, #1d2219 0 8px, #2b3524 8px 16px); box-shadow: 0 2px 0 #000; }
+body.mito .jar-body { border-color: #3c4d31; background: linear-gradient(90deg, #ffffff14, #ffffff05 40%, #ffffff14); }
+body.mito .jar-body::after { background: #ffffff22; }
+body.mito .jar-count { color: #e9a3c0; text-shadow: 0 0 6px #000; }
+body.mito .jar-form input, body.mito .cap-form textarea, body.mito .cap-form input[type=date] { background: #0d0c0e; color: var(--ink); border: 1px solid #3a3a3e; border-radius: 2px; }
+body.mito .jar-form button, body.mito .cap-new, body.mito .cap-btns button { font-family: "IM Fell English", serif; background: #0d0c0e; color: var(--ink); border: 1px solid var(--moss-dim); border-radius: 2px; }
+body.mito .wish { border-bottom-color: #2a2a2e; }
+body.mito .wish:hover { background: #1d2219; }
+body.mito .cap-item { background: #17161a; border: 1px dashed #3a3a3e; border-radius: 2px; }
+body.mito .cap-item.ready { border: 1px solid var(--moss); background: #1d2219; }
+body.mito .cap-item b { color: #e9a3c0; }
+body.mito .cap-form label { color: var(--ink); }
+.cap-form[hidden] { display: none; }
+.capsule-card { grid-column: span 2; }
+@media (max-width: 900px) { .capsule-card { grid-column: 1 / -1; } }
